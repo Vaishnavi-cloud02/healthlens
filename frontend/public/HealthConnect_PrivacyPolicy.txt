@@ -1,0 +1,7 @@
+HealthLens privacy
+
+HealthLens reads the Health Connect categories you allow: steps, heart rate, sleep, and calories burned. It does not read exercise sessions, because the Android plugin does not provide them.
+
+Readings are stored on your HealthLens account with the source marked as Health Connect. Typed readings stay separate. HealthLens does not sell this data and does not use one heart-rate number to diagnose a condition.
+
+You can turn access off in the Health Connect app. That stops new reads. Readings already saved stay until you delete them in HealthLens.

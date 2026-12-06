@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "STEPS": "Read",
+    "HEART_RATE": "Read",
+    "SLEEP": "Read",
+    "CALORIES_BURNED": "Read"
+  },
+  "groupPermissions": {
+    "ALL_VARIABLES": "",
+    "FITNESS_VARIABLES": "",
+    "HEALTH_VARIABLES": "",
+    "PROFILE_VARIABLES": ""
+  },
+  "disableBackgroundJobs": true,
+  "disableReadHealthDataHistory": false
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "code": "usda:175254",
+    "name": "Lentils, mature seeds, cooked, boiled, with salt",
+    "aliases": ["dal", "lentil", "lentils", "masoor", "pappu"],
+    "portions": [{"unit": "cup", "grams": 198, "label": "USDA 1 cup cooked lentils"}],
+    "per_100g": {"energy_kcal": 114, "protein_g": 9.02, "carbohydrate_g": 19.54, "fat_g": 0.38, "fibre_g": 7.9},
+    "source": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/175254/nutrients"
+  },
+  {
+    "code": "usda:173799",
+    "name": "Chickpeas, mature seeds, cooked, boiled, with salt",
+    "aliases": ["chickpea", "chickpeas", "chana", "garbanzo"],
+    "portions": [{"unit": "cup", "grams": 164, "label": "USDA 1 cup cooked chickpeas"}],
+    "per_100g": {"energy_kcal": 164, "protein_g": 8.86, "carbohydrate_g": 27.42, "fat_g": 2.59, "fibre_g": 7.6},
+    "source": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/173799/nutrients"
+  },
+  {
+    "code": "usda:170531",
+    "name": "Spinach, cooked, boiled, drained, with salt",
+    "aliases": ["spinach", "palak"],
+    "portions": [{"unit": "cup", "grams": 180, "label": "USDA 1 cup cooked spinach"}],
+    "per_100g": {"energy_kcal": 23, "protein_g": 2.97, "carbohydrate_g": 3.75, "fat_g": 0.26, "fibre_g": 2.4},
+    "source": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/170531/nutrients"
+  },
+  {
+    "code": "usda:173944",
+    "name": "Bananas, raw",
+    "aliases": ["banana", "bananas", "kela"],
+    "portions": [{"unit": "pieces", "grams": 118, "label": "USDA 1 medium banana"}],
+    "per_100g": {"energy_kcal": 89, "protein_g": 1.09, "carbohydrate_g": 22.84, "fat_g": 0.33, "fibre_g": 2.6},
+    "source": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/173944/nutrients"
+  },
+  {
+    "code": "usda:173424",
+    "name": "Egg, whole, cooked, hard-boiled",
+    "aliases": ["egg", "eggs", "anda"],
+    "portions": [{"unit": "pieces", "grams": 50, "label": "USDA 1 large hard-boiled egg"}],
+    "per_100g": {"energy_kcal": 155, "protein_g": 12.58, "carbohydrate_g": 1.12, "fat_g": 10.61, "fibre_g": 0},
+    "source": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/173424/nutrients"
+  },
+  {
+    "code": "usda:2647437",
+    "name": "Yogurt, plain, nonfat",
+    "aliases": ["yogurt", "yoghurt", "curd", "dahi"],
+    "per_100g": {"energy_kcal": 50, "protein_g": 4.23, "carbohydrate_g": 8.08, "fat_g": 0.0875, "fibre_g": null},
+    "source": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/2647437/nutrients"
+  },
+  {
+    "code": "usda:1750340",
+    "name": "Apples, fuji, with skin, raw",
+    "aliases": ["apple", "apples"],
+    "per_100g": {"energy_kcal": 64.7, "protein_g": 0.148, "carbohydrate_g": 15.7, "fat_g": 0.162, "fibre_g": 2.08},
+    "source": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/1750340/nutrients"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "appId": "com.healthlens.app",
+  "appName": "HealthLens",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true
+  }
+}
